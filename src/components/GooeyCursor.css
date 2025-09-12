@@ -1,0 +1,32 @@
+.gooey-cursor-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  filter: url('#goo'); /* Apply the SVG filter */
+}
+
+.cursor,
+.cursor-follower {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ff69b4; /* A vibrant pink color */
+  will-change: transform;
+}
+
+.cursor-follower {
+  background-color: #8a2be2; /* A nice purple */
+  transition: transform 0.1s ease-out;
+}
+
+/* SVG filter for the gooey effect */
+.gooey-svg {
+  display: none;
+}

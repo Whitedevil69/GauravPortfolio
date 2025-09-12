@@ -1,0 +1,50 @@
+.hero-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-100%, -50%);
+  color: white;
+  text-align: left;
+  pointer-events: none;
+}
+
+.hero-text {
+  max-width: 500px;
+  pointer-events: auto;
+}
+
+.intro-text {
+  font-size: 1.2rem;
+  color: #a0a0a0;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+  background: linear-gradient(45deg, #ff2d2d, #8a2be2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.description-text {
+  font-size: 1.5rem;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 80%;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .description-text {
+    font-size: 1.2rem;
+  }
+}

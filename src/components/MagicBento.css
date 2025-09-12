@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+.bento-section {
+    --glow-intensity: 0;
+    --glow-radius: 0;
+    --glow-x: 50%;
+    --glow-y: 50%;
+    --glow-color: 132, 0, 255;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  @media (max-width: 1024px) {
+    .card-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .card-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  .card {
+    position: relative;
+    height: 200px;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    isolation: isolate;
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  .card__header {
+    padding: 1.5rem;
+  }
+  
+  .card__label {
+    color: #a3a3a3;
+    font-size: 0.875rem;
+  }
+  
+  .card__content {
+    position: absolute;
+    inset: 0;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+  }
+  
+  .card__title {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.2;
+  }
+  
+  .card__description {
+    color: #a3a3a3;
+    margin-top: 0.5rem;
+    max-width: 80%;
+  }
+  
+  .card--text-autohide .card__content {
+    transition: opacity 0.3s ease-in-out;
+  }
+  
+  .card--text-autohide:hover .card__content {
+    opacity: 0;
+  }
+  
+  .card--border-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 1.5rem;
+    border: 2px solid transparent;
+    background: radial-gradient(circle at var(--glow-x) var(--glow-y), rgba(var(--glow-color), 1), transparent) border-box;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: var(--glow-intensity);
+    transition: opacity 0.3s ease;
+  }
+  
+  .card.particle-container {
+    overflow: hidden;
+  }
+  
+  .particle {
+    position: absolute;
+    pointer-events: none;
+    z-index: 100;
+  }
+
+  .skill-logo {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 0 10px var(--logo-glow-color)) drop-shadow(0 0 20px var(--logo-glow-color));
+    transition: filter 0.3s ease;
+  }
+
+  .card:hover .skill-logo {
+    filter: drop-shadow(0 0 15px var(--logo-glow-color)) drop-shadow(0 0 30px var(--logo-glow-color));
+  }
+
+
+  @keyframes animate-gradient {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  .skills-title {
+    font-family: 'Share Tech Mono', monospace;
+    text-align: center;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #fff;
+    background: linear-gradient(90deg, #ff8a00, #e52e71, #8a2be2, #ff8a00);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-gradient 5s ease infinite;
+    text-shadow: 0 0 15px rgba(229, 46, 113, 0.6), 0 0 30px rgba(138, 43, 226, 0.4);
+  }

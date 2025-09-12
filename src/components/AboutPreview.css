@@ -1,0 +1,59 @@
+.about-preview-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  gap: 2rem;
+  background-color: #1a1a1a;
+}
+
+.about-preview-card {
+  flex: 1;
+  max-width: 400px;
+}
+
+.about-preview-content {
+  flex: 1;
+  text-align: left;
+  color: white;
+}
+
+.about-preview-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-preview-content p {
+  font-size: 1.2rem;
+  color: #a0a0a0;
+  margin-bottom: 2rem;
+}
+
+.learn-more-button {
+  background-color: transparent;
+  color: #6a0dad;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #6a0dad;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.learn-more-button:hover {
+  background-color: #6a0dad;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .about-preview-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-preview-content {
+    text-align: center;
+  }
+}

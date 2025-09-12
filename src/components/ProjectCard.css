@@ -1,0 +1,58 @@
+.project-card {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Align content to the bottom */
+  align-items: center;
+  text-align: center;
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), border-color 0.4s ease;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  border-color: rgba(148, 0, 211, 0.8);
+  box-shadow: 
+    0 0 15px rgba(148, 0, 211, 0.6),
+    0 0 30px rgba(148, 0, 211, 0.4),
+    0 0 50px rgba(75, 0, 130, 0.3);
+}
+
+.card-content {
+  z-index: 2;
+  padding: 1.5rem;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  position: relative;
+}
+
+.card-content h3 {
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 
+    0 0 5px rgba(255, 255, 255, 0.8),
+    0 0 10px rgba(148, 0, 211, 0.5);
+}
+
+/* The container for the StarBorder needs to be positioned */
+.project-card > .star-border-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+}

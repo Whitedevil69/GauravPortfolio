@@ -1,0 +1,60 @@
+.chroma-grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.chroma-grid {
+  display: grid;
+  gap: 1rem;
+  width: 100%;
+}
+
+.chroma-card {
+  position: relative;
+  background: var(--gradient);
+  border-radius: 1rem;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  border: 2px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chroma-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 0 15px var(--border-color);
+}
+
+.chroma-card-image-container {
+  width: 100%;
+  height: 200px; /* Adjust as needed */
+  overflow: hidden;
+}
+
+.chroma-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chroma-card-content {
+  padding: 1rem;
+}
+
+.chroma-card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.chroma-card-subtitle {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.chroma-card-handle {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}

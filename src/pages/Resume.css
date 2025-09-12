@@ -1,0 +1,57 @@
+@keyframes organic-pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  }
+}
+
+.resume-download-btn {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid white;
+  border-radius: 50px;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  animation: organic-pulse 8s ease-in-out infinite;
+}
+
+.resume-download-btn:hover {
+  background: white;
+  color: black;
+  animation-play-state: paused; /* This will pause the animation on hover */
+  transform: translate(-50%, -50%) scale(1.1); /* Add a slight scale up on hover */
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.8);
+}
+
+/* Media Queries for responsiveness */
+
+@media (max-width: 768px) {
+  .resume-download-btn {
+    font-size: 1rem;
+    padding: 0.8rem 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-download-btn {
+    top: 70%;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
